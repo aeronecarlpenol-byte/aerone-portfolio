@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Regulated Full-Wave Bridge 5V Power Supply — Project by Aerone Carl Peñol</title>
+  <meta name="description" content="EasyEDA PCB layout for a regulated full-wave bridge 5V DC power supply designed by Electronics Engineering student Aerone Carl Peñol." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://aerone-carl.vercel.app/pages/project-power-supply.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Aerone Carl Peñol" />
+  <meta property="og:title" content="Regulated Full-Wave Bridge 5V Power Supply | Aerone Carl Peñol" />
+  <meta property="og:description" content="First EasyEDA PCB layout by Aerone Carl Peñol: an AC-to-5V DC regulated full-wave bridge power supply for Computer-Aided Design." />
+  <meta property="og:url" content="https://aerone-carl.vercel.app/pages/project-power-supply.html" />
+  <meta property="og:image" content="https://aerone-carl.vercel.app/assets/projects/regulated-full-wave-bridge-5v.png" />
+  <meta property="og:image:alt" content="Full PCB layout for the regulated full-wave bridge 5V power supply" />
+  <meta property="og:locale" content="en_PH" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Regulated Full-Wave Bridge 5V Power Supply | Aerone Carl Peñol" />
+  <meta name="twitter:description" content="EasyEDA PCB layout for an AC-to-5V DC regulated full-wave bridge power supply." />
+  <meta name="twitter:image" content="https://aerone-carl.vercel.app/assets/projects/regulated-full-wave-bridge-5v.png" />
+  <meta name="twitter:image:alt" content="Full PCB layout for the regulated full-wave bridge 5V power supply" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CreativeWork",
+        "name": "Regulated Full-Wave Bridge 5V Power Supply",
+        "description": "First EasyEDA PCB layout by Aerone Carl Peñol: an AC-to-5V DC regulated full-wave bridge power supply for Computer-Aided Design coursework.",
+        "url": "https://aerone-carl.vercel.app/pages/project-power-supply.html",
+        "image": "https://aerone-carl.vercel.app/assets/projects/regulated-full-wave-bridge-5v.png",
+        "author": {
+          "@type": "Person",
+          "@id": "https://aerone-carl.vercel.app/#person",
+          "name": "Aerone Carl Peñol",
+          "url": "https://aerone-carl.vercel.app/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://aerone-carl.vercel.app/" },
+          { "@type": "ListItem", "position": 2, "name": "Regulated Full-Wave Bridge 5V Power Supply", "item": "https://aerone-carl.vercel.app/pages/project-power-supply.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="icon" type="image/jpeg" href="../assets/brand/aerone-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/sections.css" />
+  <link rel="stylesheet" href="../css/motion.css" />
+  <link rel="stylesheet" href="/css/navigation.css" />
+  <link rel="stylesheet" href="../css/axiom-project.css" />
+</head>
+<body>
+
+<header id="main-nav" class="nav" role="banner">
+  <div class="container nav__inner">
+    <a href="../index.html" class="nav__brand" aria-label="Aerone Carl Peñol — Home">
+      <img src="../assets/brand/aerone-logo.jpg" alt="Aerone Carl Peñol logo" class="nav__logo" />
+      <span>Aerone</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary navigation">
+      <a href="../index.html#hero"        class="nav__link">Home</a>
+      <a href="../index.html#about"       class="nav__link">About</a>
+      <a href="../index.html#exploring"   class="nav__link active" aria-current="page">Projects</a>
+      <a href="/research"                 class="nav__link">Research</a>
+      <a href="../index.html#experience"  class="nav__link">Experience</a>
+      <a href="../index.html#skills"      class="nav__link">Skills</a>
+      <a href="../index.html#contact"     class="nav__link">Contact</a>
+    </nav>
+    <div class="nav__cta">
+      <a href="mailto:aeronecarlpenol@gmail.com" class="btn btn--primary btn--sm">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        Get in Touch
+      </a>
+    </div>
+    <button id="nav-toggle" class="nav__toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-drawer">
+      <span class="nav__toggle-bar"></span>
+      <span class="nav__toggle-bar"></span>
+      <span class="nav__toggle-bar"></span>
+    </button>
+  </div>
+  <nav id="nav-drawer" class="nav__drawer" aria-label="Mobile navigation">
+    <a href="../index.html#hero"        class="nav__drawer-link">Home</a>
+    <a href="../index.html#about"       class="nav__drawer-link">About</a>
+    <a href="../index.html#exploring"   class="nav__drawer-link active" aria-current="page">Projects</a>
+    <a href="/research"                 class="nav__drawer-link">Research</a>
+    <a href="../index.html#experience"  class="nav__drawer-link">Experience</a>
+    <a href="../index.html#skills"      class="nav__drawer-link">Skills</a>
+    <a href="../index.html#contact"     class="nav__drawer-link">Contact</a>
+  </nav>
+</header>
+
+<main class="project-detail">
+  <div class="container">
+
+    <div class="project-detail__back">
+      <a href="../index.html#exploring" class="btn btn--secondary btn--sm">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+        Back to Projects
+      </a>
+    </div>
+
+    <figure class="axiom-preview">
+      <img src="../assets/projects/regulated-full-wave-bridge-5v.png" width="842" height="847" alt="Full PCB layout for the regulated full-wave bridge 5V power supply" fetchpriority="high" />
+      <figcaption>EasyEDA PCB layout — Regulated Full-Wave Bridge 5V Power Supply</figcaption>
+    </figure>
+    <div class="project-detail__live-action">
+      <a href="../assets/projects/regulated-full-wave-bridge-5v.png" class="card__icon-link" target="_blank" rel="noopener noreferrer">Open full PCB image</a>
+    </div>
+
+    <div class="project-detail__meta">
+      <span class="tag tag--neutral">Coursework</span>
+      <span class="tag">Electronics Engineering</span>
+      <span class="tag">PCB Design</span>
+      <span class="tag">EasyEDA</span>
+      <span class="tag">5V Power Supply</span>
+    </div>
+
+    <h1 style="font-size:var(--text-3xl);font-weight:var(--weight-bold);color:var(--text-primary);margin-bottom:var(--space-3);line-height:1.25;">
+      Regulated Full-Wave Bridge 5V Power Supply
+    </h1>
+    <p style="font-size:var(--text-lg);color:var(--text-muted);margin-bottom:var(--space-10);">
+      AC-to-5V DC Power Supply PCB Layout in EasyEDA
+    </p>
+
+    <div class="project-detail__body">
+      <div>
+
+        <div class="project-section">
+          <h2>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Overview
+          </h2>
+          <p>My first EasyEDA PCB layout: an AC-to-5V DC regulated full-wave bridge power supply designed for Computer-Aided Design coursework at the Technological University of the Philippines – Visayas.</p>
+        </div>
+
+        <div class="project-section">
+          <h2>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            My Contribution
+          </h2>
+          <ul>
+            <li>Designed the full PCB layout in EasyEDA for Computer-Aided Design.</li>
+            <li>Arranged component footprints, trace routing, and board clearances for a regulated 5V DC output stage.</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <aside class="project-sidebar">
+
+        <div class="project-sidebar__card">
+          <h4>Tools &amp; Technologies</h4>
+          <div class="tags">
+            <span class="tag">EasyEDA</span>
+            <span class="tag">PCB Design</span>
+            <span class="tag">5V Power Supply</span>
+            <span class="tag">Computer-Aided Design</span>
+          </div>
+        </div>
+
+        <div class="project-sidebar__card">
+          <h4>Project Type</h4>
+          <p style="font-size:var(--text-sm);color:var(--text-secondary);">Electronics Engineering Coursework</p>
+        </div>
+
+        <div class="project-sidebar__card">
+          <h4>Institution</h4>
+          <p style="font-size:var(--text-sm);color:var(--text-secondary);">TUP–Visayas</p>
+        </div>
+
+      </aside>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <img src="../assets/brand/aerone-logo.jpg" alt="Aerone Carl Peñol logo" class="footer__logo" />
+      <span>Aerone Carl Peñol</span>
+    </div>
+    <p class="footer__copy">&copy; <span id="footer-year">2026</span> Aerone Carl Peñol.</p>
+  </div>
+</footer>
+
+<button id="back-to-top" class="back-to-top" aria-label="Back to top of page" title="Back to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script src="../js/nav.js" defer></script>
+<script src="../js/scroll.js" defer></script>
+<script src="../js/interactions.js" defer></script>
+<script src="../js/motion.js" defer></script>
+</body>
+</html>
