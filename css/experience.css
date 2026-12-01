@@ -148,6 +148,7 @@
 #experience .experience-highlights li[data-icon="code"] { --badge-art: url('../assets/brand/html5.svg'); }
 #experience .experience-highlights li[data-icon="axiom"] { --badge-art: url('../assets/projects/axiom-studia/logo.png'); --badge-surface: #0d1117; --badge-size: 150%; }
 #experience .experience-highlights li[data-icon="aerofile"] { --badge-art: url('../assets/projects/aerofile-logo.png'); --badge-surface: #080809; --badge-size: 80%; }
+#experience .experience-highlights li[data-icon="circute"] { --badge-art: url('../assets/brand/circute.svg'); --badge-surface: #0a0f18; --badge-size: 88%; }
 #experience .experience-highlights li[data-icon="deployment"] { --badge-art: url('../assets/brand/github.svg'); --badge-surface: #17324f; }
 #experience .experience-highlights li[data-icon="engineering"] { --badge-art: url('../assets/brand/electric-mark.jpg'); --badge-size: cover; }
 #experience .experience-highlights li[data-icon="ai"] { --badge-art: url('../assets/brand/codex.svg'); }
