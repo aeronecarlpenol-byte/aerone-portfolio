@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Circute — Project by Aerone Carl Peñol</title>
-  <meta name="description" content="Circute by Aerone Carl Peñol — an interactive electrical circuit simulator powered by Modified Nodal Analysis (MNA) with live per-resistor measurements and circuit analysis tools." />
+  <meta name="description" content="Circute by Aerone Carl Peñol — an interactive electrical circuit simulator powered by Modified Nodal Analysis (MNA) with Play/Pause/Speed controls, SPDT switching, wire rubber-banding, and live per-resistor measurements." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://aerone-carl.vercel.app/pages/project-circute.html" />
 
@@ -12,7 +12,7 @@
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Aerone Carl Peñol" />
   <meta property="og:title" content="Circute — Understand Every Connection. | Aerone Carl Peñol" />
-  <meta property="og:description" content="Interactive electrical circuit simulator powered by Modified Nodal Analysis (MNA) with live resistor measurements, KCL/KVL checks, and Thevenin/Norton analysis." />
+  <meta property="og:description" content="Interactive electrical circuit simulator powered by Modified Nodal Analysis (MNA) with Play/Pause/Speed controls, SPDT switching, wire rubber-banding, and live resistor measurements." />
   <meta property="og:url" content="https://aerone-carl.vercel.app/pages/project-circute.html" />
   <meta property="og:image" content="https://aerone-carl.vercel.app/assets/projects/circute-preview.png" />
   <meta property="og:image:alt" content="Circute schematic editor showing live node voltages, current flow, and per-resistor measurements" />
@@ -21,7 +21,7 @@
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Circute — Understand Every Connection. | Aerone Carl Peñol" />
-  <meta name="twitter:description" content="Interactive electrical circuit simulator powered by Modified Nodal Analysis (MNA) with live resistor measurements and circuit analysis tools." />
+  <meta name="twitter:description" content="Interactive electrical circuit simulator powered by Modified Nodal Analysis (MNA) with Play/Pause/Speed controls, wire rubber-banding, and live resistor measurements." />
   <meta name="twitter:image" content="https://aerone-carl.vercel.app/assets/projects/circute-preview.png" />
   <meta name="twitter:image:alt" content="Circute schematic workspace preview" />
 
@@ -34,7 +34,7 @@
         "name": "Circute",
         "applicationCategory": "EducationalApplication",
         "operatingSystem": "Web",
-        "description": "An interactive electrical circuit simulator powered by Modified Nodal Analysis (MNA) with live per-resistor measurements, node inspection, and circuit analysis tools.",
+        "description": "An interactive electrical circuit simulator powered by Modified Nodal Analysis (MNA) with Play/Pause/Speed controls, SPDT switching, wire rubber-banding, and live per-resistor measurements.",
         "url": "https://aerone-carl.vercel.app/pages/project-circute.html",
         "image": "https://aerone-carl.vercel.app/assets/projects/circute-preview.png",
         "codeRepository": "https://github.com/aeronecarlpenol-byte/Circute",
@@ -160,9 +160,9 @@
             My Contribution
           </h2>
           <ul>
-            <li>Built a Modified Nodal Analysis (MNA) solver in JavaScript using Gaussian elimination with partial pivoting, separated from the rendering layer.</li>
-            <li>Implemented terminal-based netlist extraction so crossing wires without a junction stay electrically isolated.</li>
-            <li>Added step-by-step circuit analysis tools for Ohm's Law, KCL, KVL, Nodal/Mesh equations, Superposition, Thevenin/Norton equivalents, and power conservation (ΣP = 0).</li>
+            <li>Built a Modified Nodal Analysis (MNA) solver in JavaScript using Gaussian elimination with partial pivoting, nonlinear diode/LED Newton-Raphson iterations, and Backward Euler transient stepping, separated from the rendering layer.</li>
+            <li>Implemented structured terminal/wire records and terminal-based netlist extraction so crossing wires without a junction stay electrically isolated.</li>
+            <li>Built the Phase 2 interactive schematic builder with click-drag L-preview wiring, automatic wire rubber-banding on move/rotate, Duplicate, SPDT switching, and Play/Pause/Speed simulation controls.</li>
           </ul>
         </div>
 
@@ -172,9 +172,9 @@
             Capabilities
           </h2>
           <ul>
-            <li><strong>Per-Resistor Inspector</strong> — View R, V<sub>R</sub> = V<sub>1</sub> - V<sub>2</sub>, I<sub>R</sub>, P<sub>R</sub>, terminal voltages, polarity, and current direction immediately on edit.</li>
-            <li><strong>Live Schematic Overlays</strong> — Toggle voltage, current, resistance, power, node voltage badges, and conventional current-flow animation.</li>
-            <li><strong>Diagnostics &amp; Validation</strong> — Detects missing ground, floating nodes, open pins, zero-ohm resistors, and singular matrices; verified with a 29-check mathematical validation suite.</li>
+            <li><strong>Interactive Schematic Builder</strong> — Place and duplicate components, toggle SPDT switches, click-drag L-preview wires, and move or rotate parts with automatic wire rubber-banding.</li>
+            <li><strong>Per-Resistor Inspector &amp; Overlays</strong> — View R, V<sub>R</sub> = V<sub>1</sub> - V<sub>2</sub>, I<sub>R</sub>, P<sub>R</sub>, terminal voltages, polarity, and current direction immediately on edit, with Play/Pause/Speed controls.</li>
+            <li><strong>Network Diagnostics &amp; Validation</strong> — Detects missing ground, floating nodes, open pins, zero-ohm resistors, and singular matrices, backed by an automated validation suite.</li>
           </ul>
         </div>
 
