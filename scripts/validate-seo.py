@@ -6,6 +6,7 @@ pages = [
     'research/index.html',
     'pages/project-axiom.html',
     'pages/project-aerofile.html',
+    'pages/project-circute.html',
     'pages/project-power-supply.html',
     'pages/project-solar.html',
 ]

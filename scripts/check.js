@@ -19,7 +19,8 @@ for (const page of pages) {
 }
 // Only public portfolio assets belong in the static deployment output.
 fs.mkdirSync('dist', { recursive: true });
-for (const entry of ['index.html', 'robots.txt', 'sitemap.xml', 'research', 'css', 'js', 'assets', 'pages']) {
+const verificationFiles = fs.readdirSync('.').filter(file => /^google[a-z0-9]+\.html$/i.test(file));
+for (const entry of ['index.html', 'robots.txt', 'sitemap.xml', ...verificationFiles, 'research', 'css', 'js', 'assets', 'pages']) {
   fs.cpSync(entry, path.join('dist', entry), { recursive: true });
 }
 console.log('Syntax and asset checks passed. Static portfolio built in dist/.');
