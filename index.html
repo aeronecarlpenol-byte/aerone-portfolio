@@ -345,6 +345,17 @@
         <ul class="work-card__tags"><li>FastAPI</li><li>Next.js</li><li>Jetpack Compose</li></ul>
         <a class="work-card__link" href="pages/project-aerofile.html" data-project-story="story-unifile">Open project story <span class="sr-only">for AeroFile — Simplifying Every Format.</span><span aria-hidden="true">&nbsp;↗</span></a>
       </li>
+      <li class="work-card">
+        <a class="work-pile" href="pages/project-circute.html" data-project-story="story-circute" aria-label="Open Circute project story, 1 image">
+          <img class="work-pile__image" src="assets/projects/circute-preview.png" width="1280" height="720" alt="Circute schematic editor showing live node voltages, current flow, and per-resistor measurements" loading="lazy" decoding="async" />
+          <span class="work-pile__label">04 / Electronics &amp; Software</span><span class="work-pile__count">1 image</span><span class="work-pile__open" aria-hidden="true">↗</span>
+        </a>
+        <div class="work-card__meta"><span>Personal project</span><span class="work-card__status">Live</span></div>
+        <h3>Circute — Understand Every Connection.</h3>
+        <p class="work-card__description">An interactive electrical circuit simulator powered by Modified Nodal Analysis with live resistor measurements, KCL/KVL checks, and Thevenin/Norton analysis.</p>
+        <ul class="work-card__tags"><li>JavaScript</li><li>MNA Solver</li><li>Canvas 2D</li></ul>
+        <a class="work-card__link" href="pages/project-circute.html" data-project-story="story-circute">Open project story <span class="sr-only">for Circute — Understand Every Connection.</span><span aria-hidden="true">&nbsp;↗</span></a>
+      </li>
     </ul>
   </div>
 </section><!-- ───────────────────────────────────────────────────     PROJECTS
@@ -811,6 +822,26 @@
       <h3>Tools &amp; technologies</h3><ul class="work-card__tags"><li>Python / FastAPI</li><li>Next.js / React</li><li>Tailwind CSS</li><li>PyMuPDF</li><li>Kotlin / Compose</li></ul>
       <div class="work-story__links"><a href="pages/project-aerofile.html" target="_blank" rel="noopener noreferrer">Full project page ↗</a><a href="https://github.com/aeronecarlpenol-byte/aerofile" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
       <img class="work-story__logo" src="assets/projects/aerofile-logo.png" width="40" height="40" alt="AeroFile logo" />
+    </div>
+  </div>
+</template>
+<template id="story-circute">
+  <div class="work-story__layout">
+    <div class="work-gallery" role="region" aria-label="Circute image gallery">
+      <div class="work-gallery__stage"><figure><img src="assets/projects/circute-preview.png" width="1280" height="720" alt="Circute schematic editor showing live node voltages, current flow, and per-resistor measurements" decoding="async" /><figcaption>Circute Workspace — Mixed resistive network with live node voltages, current flow, and per-resistor measurements.</figcaption></figure></div>
+      <div class="work-gallery__arrows" hidden><button type="button" data-gallery-prev aria-label="Previous image">← Previous</button><button type="button" data-gallery-next aria-label="Next image">Next →</button></div>
+      <p class="work-gallery__count" role="status" aria-live="polite" aria-atomic="true"></p>
+      <div class="work-gallery__thumbnails" role="group" aria-label="Choose image"></div>
+    </div>
+    <div class="work-story__copy">
+      <div class="work-card__meta"><span>Personal project</span><span class="work-card__status">Live</span></div>
+      <h2 id="story-title">Circute — Understand Every Connection.</h2>
+      <p>An interactive electrical circuit simulator built to connect circuit theory with real network behavior—select any resistor or node to inspect its exact voltage, current, power, and KCL balance.</p>
+      <h3>What it does</h3><p>Uses a Modified Nodal Analysis (MNA) solver separated from the Canvas 2D schematic editor. Supports terminal-accurate wiring, live current-flow animation, Ohm's Law, KCL/KVL, Nodal/Mesh equations, Superposition, Thevenin &amp; Norton equivalents, and power conservation checks.</p>
+      <h3>My contribution</h3><ul><li>Implemented the MNA solver with Gaussian elimination, nonlinear diode/LED Newton-Raphson iterations, and Backward Euler transient stepping.</li><li>Built the schematic editor, per-resistor measurement inspector, circuit diagnostics, and a 29-check mathematical validation suite.</li></ul>
+      <h3>Tools &amp; technologies</h3><ul class="work-card__tags"><li>HTML / CSS</li><li>JavaScript</li><li>Canvas 2D</li><li>Modified Nodal Analysis</li></ul>
+      <div class="work-story__links"><a href="pages/project-circute.html" target="_blank" rel="noopener noreferrer">Full project page ↗</a><a href="https://github.com/aeronecarlpenol-byte/Circute" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+      <img class="work-story__logo" src="assets/projects/circute-logo.png" width="40" height="40" alt="Circute logo" />
     </div>
   </div>
 </template>
