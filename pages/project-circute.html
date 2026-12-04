@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Circute — Project by Aerone Carl Peñol</title>
-  <meta name="description" content="Circute by Aerone Carl Peñol — an interactive electrical circuit simulator powered by Modified Nodal Analysis (MNA) with Play/Pause/Speed controls, SPDT switching, wire rubber-banding, and live per-resistor measurements." />
+  <meta name="description" content="Circute is a web-based circuit simulator inspired by EveryCircuit, built by Aerone Carl Peñol to explore AC and DC circuits through interactive simulation and live measurements." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://aerone-carl.vercel.app/pages/project-circute.html" />
 
@@ -12,7 +12,7 @@
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Aerone Carl Peñol" />
   <meta property="og:title" content="Circute — Understand Every Connection. | Aerone Carl Peñol" />
-  <meta property="og:description" content="Interactive electrical circuit simulator powered by Modified Nodal Analysis (MNA) with Play/Pause/Speed controls, SPDT switching, wire rubber-banding, and live resistor measurements." />
+  <meta property="og:description" content="EveryCircuit-inspired web circuit simulator for AC/DC circuits, interactive wiring, simulation, and live electrical measurements." />
   <meta property="og:url" content="https://aerone-carl.vercel.app/pages/project-circute.html" />
   <meta property="og:image" content="https://aerone-carl.vercel.app/assets/projects/circute-preview.png" />
   <meta property="og:image:alt" content="Circute schematic editor showing live node voltages, current flow, and per-resistor measurements" />
@@ -34,7 +34,7 @@
         "name": "Circute",
         "applicationCategory": "EducationalApplication",
         "operatingSystem": "Web",
-        "description": "An interactive electrical circuit simulator powered by Modified Nodal Analysis (MNA) with Play/Pause/Speed controls, SPDT switching, wire rubber-banding, and live per-resistor measurements.",
+        "description": "EveryCircuit-inspired web circuit simulator for AC/DC circuits, interactive wiring, simulation, and live electrical measurements.",
         "url": "https://aerone-carl.vercel.app/pages/project-circute.html",
         "image": "https://aerone-carl.vercel.app/assets/projects/circute-preview.png",
         "codeRepository": "https://github.com/aeronecarlpenol-byte/Circute",
@@ -121,7 +121,7 @@
 
     <figure class="axiom-preview">
       <img src="../assets/projects/circute-preview.png" width="1280" height="720" alt="Circute schematic editor showing live node voltages, current flow, and per-resistor measurements" fetchpriority="high" />
-      <figcaption>Circute Workspace — Interactive schematic editor with live Modified Nodal Analysis, node voltages, and per-resistor measurements.</figcaption>
+      <figcaption>Circute Workspace — Interactive schematic editor with live node voltages and per-resistor measurements.</figcaption>
     </figure>
     <div class="project-detail__live-action">
       <a href="https://github.com/aeronecarlpenol-byte/Circute" class="card__icon-link" target="_blank" rel="noopener noreferrer">View Circute on GitHub</a>
@@ -131,7 +131,7 @@
       <span class="tag tag--status-research">Live</span>
       <span class="tag tag--neutral">Circuit Simulator</span>
       <span class="tag">JavaScript</span>
-      <span class="tag">MNA Solver</span>
+      <span class="tag">Circuit Simulation</span>
       <span class="tag">Canvas 2D</span>
     </div>
 
@@ -151,7 +151,7 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
             Overview
           </h2>
-          <p>I built Circute to connect DC and basic circuit theory with what happens inside an actual network. Instead of just drawing schematics, you can place components, wire terminals, and click any resistor or node to see its exact voltage drop, current, power, and KCL balance.</p>
+          <p>I built Circute while studying AC and DC circuits to make class concepts more hands-on. Inspired by EveryCircuit, it lets me build circuits, run simulations, and inspect live voltage, current, resistance, power, and node readings.</p>
         </div>
 
         <div class="project-section">
@@ -160,7 +160,7 @@
             My Contribution
           </h2>
           <ul>
-            <li>Built a Modified Nodal Analysis (MNA) solver in JavaScript using Gaussian elimination with partial pivoting, nonlinear diode/LED Newton-Raphson iterations, and Backward Euler transient stepping, separated from the rendering layer.</li>
+            <li>Built the circuit simulation experience for AC/DC sources, passive components, switches, diodes, and LEDs, with transient simulation and live electrical measurements.</li>
             <li>Implemented structured terminal/wire records and terminal-based netlist extraction so crossing wires without a junction stay electrically isolated.</li>
             <li>Built the Phase 2 interactive schematic builder with click-drag L-preview wiring, automatic wire rubber-banding on move/rotate, Duplicate, SPDT switching, and Play/Pause/Speed simulation controls.</li>
           </ul>
@@ -188,7 +188,7 @@
             <span class="tag">HTML / CSS</span>
             <span class="tag">JavaScript (ES Modules)</span>
             <span class="tag">Canvas 2D</span>
-            <span class="tag">Modified Nodal Analysis</span>
+            <span class="tag">Circuit Simulation</span>
             <span class="tag">Linear Algebra</span>
           </div>
         </div>
