@@ -1,0 +1,29 @@
+/* The actual project snapshots form the planes of the 3D interaction. */
+@media (hover: hover) and (pointer: fine) {
+  .work-pile { transform-style: preserve-3d; }
+  .work-card .work-pile,
+  .work-card:nth-child(2) .work-pile {
+    transform: perspective(950px) rotateX(var(--work-rx, 0deg)) rotateY(var(--work-ry, 0deg)) rotateZ(var(--work-rz, -2deg)) translateY(var(--work-lift, 0px));
+    transition: transform 420ms cubic-bezier(.2,.8,.2,1), border-color 200ms, box-shadow 200ms;
+  }
+  .work-card:nth-child(2) .work-pile { --work-rz: 2deg; }
+  .work-card .work-pile:hover,
+  .work-card:nth-child(2) .work-pile:hover,
+  .work-card .work-pile:focus-visible {
+    --work-rz: 0deg;
+    --work-lift: -8px;
+    border-color: var(--blue-highlight);
+    box-shadow: 0 24px 38px rgb(0 0 0 / .36);
+  }
+  .work-pile__image { transform: translateZ(24px); transition: transform 420ms cubic-bezier(.2,.8,.2,1); }
+  .work-pile__label, .work-pile__open { transform: translateZ(36px); }
+  .work-pile__count { transform: translateZ(48px) rotate(4deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .work-card .work-pile, .work-card:nth-child(2) .work-pile,
+  .work-card .work-pile:hover, .work-card .work-pile:focus-visible {
+    transform: none;
+    transition: none;
+  }
+  .work-pile__image, .work-pile__label, .work-pile__open, .work-pile__count { transform: none; transition: none; }
+}
