@@ -1,0 +1,54 @@
+/* A quiet circuit instrument behind the portrait, with Aceternity-style depth. */
+.portfolio-home .hero-visual { perspective: 1000px; }
+.portfolio-home .hero-portrait {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+  transition: transform 500ms cubic-bezier(.2,.8,.2,1);
+}
+.portfolio-home .hero-portrait::before {
+  content: '';
+  position: absolute;
+  inset: 8% 8% 11%;
+  border-radius: 50%;
+  background: radial-gradient(circle at var(--glow-x, 50%) var(--glow-y, 50%), rgba(88,166,255,.32), rgba(42,105,185,.09) 42%, transparent 70%);
+  filter: blur(22px);
+  transform: translateZ(-55px);
+  pointer-events: none;
+}
+.portfolio-home .hero-portrait__image { position: relative; z-index: 2; transform: translateZ(34px); }
+.portfolio-home .hero-portrait__orbit {
+  position: absolute;
+  inset: 9%;
+  z-index: 3;
+  border: 1px solid rgba(88,166,255,.4);
+  border-radius: 50%;
+  box-shadow: 0 0 18px rgba(88,166,255,.12), inset 0 0 18px rgba(88,166,255,.08);
+  pointer-events: none;
+}
+.portfolio-home .hero-portrait__orbit--outer { transform: translateZ(10px) rotateX(67deg) rotate(-24deg); animation: hero-orbit 18s linear infinite; }
+.portfolio-home .hero-portrait__orbit--inner { inset: 17%; border-style: dashed; opacity: .55; transform: translateZ(18px) rotateY(66deg) rotate(20deg); animation: hero-orbit-reverse 24s linear infinite; }
+.portfolio-home .hero-portrait__node {
+  position: absolute;
+  z-index: 3;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #8bc3ff;
+  box-shadow: 0 0 0 5px rgba(88,166,255,.12), 0 0 18px #58a6ff;
+  pointer-events: none;
+  animation: hero-node-pulse 3s ease-in-out infinite alternate;
+}
+.portfolio-home .hero-portrait__node--one { top: 22%; left: 12%; transform: translateZ(55px); }
+.portfolio-home .hero-portrait__node--two { top: 63%; right: 9%; transform: translateZ(55px); animation-delay: -1.5s; }
+.portfolio-home .hero-portrait:not(.is-in-view) .hero-portrait__orbit,
+.portfolio-home .hero-portrait:not(.is-in-view) .hero-portrait__node { animation-play-state: paused; }
+@keyframes hero-orbit { to { transform: translateZ(10px) rotateX(67deg) rotate(336deg); } }
+@keyframes hero-orbit-reverse { to { transform: translateZ(18px) rotateY(66deg) rotate(-340deg); } }
+@keyframes hero-node-pulse { to { opacity: .45; box-shadow: 0 0 0 9px rgba(88,166,255,.04), 0 0 8px #58a6ff; } }
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-home .hero-portrait { transform: none; transition: none; }
+  .portfolio-home .hero-portrait__orbit, .portfolio-home .hero-portrait__node { animation: none; }
+}
