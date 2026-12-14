@@ -290,3 +290,53 @@
   #experience .experience-highlights li { transition: none; }
   #experience .experience-highlights li:hover { transform: none; }
 }
+
+/* A stronger header and separated note give each highlight a clear reading order. */
+#experience .experience-highlights li {
+  grid-template-columns: 48px minmax(0, 1fr);
+  grid-template-rows: minmax(48px, auto) auto;
+  align-items: center;
+  gap: 0 16px;
+  padding: 18px 20px 20px;
+  border-color: rgb(var(--signal-rgb) / .34);
+  background:
+    linear-gradient(135deg, rgb(var(--signal-rgb) / .11), transparent 55%),
+    var(--experience-card);
+  box-shadow: inset 3px 0 rgb(var(--signal-rgb) / .7), inset 0 1px rgb(255 255 255 / .055);
+}
+#experience .experience-highlights li::before {
+  grid-column: 1; grid-row: 1;
+  width: 46px; height: 46px;
+  border-radius: 12px;
+  border-color: rgb(var(--signal-rgb) / .45);
+  background-color: var(--badge-surface, #f5faff);
+  box-shadow: 0 0 0 4px rgb(var(--signal-rgb) / .07);
+}
+#experience .experience-highlights h4 {
+  grid-column: 2; grid-row: 1;
+  font-size: 1.05rem;
+}
+#experience .experience-highlights p {
+  grid-column: 1 / -1; grid-row: 2;
+  max-width: none;
+  margin-top: 14px;
+  padding-top: 13px;
+  border-top: 1px solid rgb(var(--signal-rgb) / .18);
+  font-size: .9375rem;
+  line-height: 1.65;
+}
+#experience .experience-highlights li::after {
+  width: 42px; height: 42px;
+  background:
+    radial-gradient(circle at 0 100%, rgb(var(--signal-rgb) / .8) 0 2px, transparent 3px),
+    linear-gradient(135deg, transparent 46%, rgb(var(--signal-rgb) / .25) 47% 49%, transparent 50%);
+}
+[data-theme="light"] #experience .experience-highlights li {
+  background: linear-gradient(135deg, rgb(var(--signal-rgb) / .08), transparent 60%), #f8fbff;
+  box-shadow: inset 3px 0 rgb(var(--signal-rgb) / .65), inset 0 1px #fff;
+}
+@media (max-width: 759px) {
+  #experience .experience-highlights li { grid-template-columns: 42px minmax(0, 1fr); padding: 16px; gap: 0 12px; }
+  #experience .experience-highlights li::before { width: 40px; height: 40px; }
+  #experience .experience-highlights p { font-size: 1rem; }
+}
