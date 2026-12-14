@@ -253,3 +253,40 @@
   #experience .experience-highlights li::before { width: 36px; height: 36px; }
   #experience .experience-highlights h4 { font-size: 1rem; }
 }
+
+/* Small circuit details reinforce the moving timeline signal. */
+#experience .experience-highlights li { position: relative; overflow: hidden; }
+#experience .experience-highlights li::after {
+  content: ''; position: absolute; top: 0; right: 0; width: 34px; height: 34px;
+  border-top: 1px solid rgb(var(--signal-rgb) / .46);
+  border-right: 1px solid rgb(var(--signal-rgb) / .46);
+  border-radius: 0 17px 0 0;
+  background: radial-gradient(circle at 0 100%, rgb(var(--signal-rgb) / .8) 0 2px, transparent 3px);
+  opacity: .65; pointer-events: none;
+}
+#experience .experience-year-heading { display: flex; align-items: center; gap: .75rem; }
+#experience .experience-year-heading::after {
+  content: ''; width: clamp(2rem, 5vw, 4rem); height: 1px;
+  background: linear-gradient(90deg, var(--blue-highlight), transparent);
+}
+#main-content #experience .learning-timeline__entry.is-current::before {
+  animation: experience-node-breathe 2.4s ease-in-out infinite;
+}
+@keyframes experience-node-breathe {
+  50% { box-shadow: 0 0 0 7px rgb(var(--signal-rgb) / .1), 0 0 20px rgb(var(--signal-rgb) / .55); }
+}
+@media (hover: hover) and (pointer: fine) {
+  #experience .experience-highlights li {
+    transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+  }
+  #experience .experience-highlights li:hover {
+    transform: translateY(-3px);
+    border-color: rgb(var(--signal-rgb) / .68);
+    box-shadow: 0 10px 24px rgb(0 0 0 / .12);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #main-content #experience .learning-timeline__entry.is-current::before { animation: none; }
+  #experience .experience-highlights li { transition: none; }
+  #experience .experience-highlights li:hover { transform: none; }
+}
