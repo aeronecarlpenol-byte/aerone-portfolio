@@ -340,3 +340,13 @@
   #experience .experience-highlights li::before { width: 40px; height: 40px; }
   #experience .experience-highlights p { font-size: 1rem; }
 }
+
+/* Accent colors identify the kind of work while headings remain high contrast. */
+#experience .experience-highlights li:is([data-icon="circute"], [data-icon="engineering"], [data-icon="university"], [data-icon="autocad"], [data-icon="exploration"]) { --signal-rgb: 76 204 202; }
+#experience .experience-highlights li[data-icon="ai"] { --signal-rgb: 174 151 255; }
+#experience .experience-highlights li:is([data-icon="journalism"], [data-icon="award"]) { --signal-rgb: 235 183 104; }
+#experience .experience-highlights li:is([data-icon="leadership"], [data-icon="communication"], [data-icon="peace"]) { --signal-rgb: 112 201 167; }
+[data-theme="light"] #experience .experience-highlights li:is([data-icon="circute"], [data-icon="engineering"], [data-icon="university"], [data-icon="autocad"], [data-icon="exploration"]) { --signal-rgb: 0 119 123; }
+[data-theme="light"] #experience .experience-highlights li[data-icon="ai"] { --signal-rgb: 103 72 175; }
+[data-theme="light"] #experience .experience-highlights li:is([data-icon="journalism"], [data-icon="award"]) { --signal-rgb: 151 93 19; }
+[data-theme="light"] #experience .experience-highlights li:is([data-icon="leadership"], [data-icon="communication"], [data-icon="peace"]) { --signal-rgb: 26 116 75; }
