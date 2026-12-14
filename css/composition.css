@@ -1,10 +1,10 @@
 /* Shared page geometry. Section files own their inner grids; this file owns
    the canvas, reading scale and rhythm between those compositions. */
 .portfolio-home {
-  --container-max: calc(1120px + var(--content-pad) * 2);
+  --container-max: calc(1010px + var(--content-pad) * 2);
   --content-pad: clamp(40px, 4.3vw, 64px);
   --layout-gap: clamp(2rem, 4vw, 4rem);
-  --section-gap: 96px;
+  --section-gap: clamp(6rem, 11vw, 8.8rem);
   --heading-size: clamp(2rem, 3.8vw, 3.5rem);
 }
 
@@ -13,6 +13,7 @@
   --hero-gap: clamp(2rem, 4vw, 4rem);
   --hero-space: 1.5rem;
   width: 100%;
+  min-height: clamp(42rem, 62vw, 49rem);
   max-width: var(--container-max);
   margin-inline: auto;
   padding: .75rem var(--content-pad) 2rem;
@@ -70,6 +71,7 @@
 .portfolio-home .hero-statement { margin: 0; font-size: clamp(1.35rem, 2vw, 1.8rem); line-height: 1.3; text-align: left; }
 .portfolio-home .hero-statement br { display: initial; }
 @media (max-width: 900px) {
+  .portfolio-home #hero { min-height: 0; }
   .portfolio-home #hero .hero-actions__break { display: none; }
   .portfolio-home .hero-showcase { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .portfolio-home .hero-copy { align-content: start; }
