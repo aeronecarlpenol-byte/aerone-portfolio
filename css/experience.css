@@ -350,3 +350,19 @@
 [data-theme="light"] #experience .experience-highlights li[data-icon="ai"] { --signal-rgb: 103 72 175; }
 [data-theme="light"] #experience .experience-highlights li:is([data-icon="journalism"], [data-icon="award"]) { --signal-rgb: 151 93 19; }
 [data-theme="light"] #experience .experience-highlights li:is([data-icon="leadership"], [data-icon="communication"], [data-icon="peace"]) { --signal-rgb: 26 116 75; }
+
+/* The 2026 projects lead the story; their entrance follows the timeline reveal. */
+#experience [data-group-year="2026"] .experience-highlights li:nth-child(-n+3) {
+  border-top-color: rgb(var(--signal-rgb) / .6);
+}
+@media (prefers-reduced-motion: no-preference) {
+  #experience [data-group-year="2026"] .learning-timeline__entry.section-entered .experience-highlights li:nth-child(-n+3) {
+    animation: experience-project-enter 520ms cubic-bezier(.22, 1, .36, 1) backwards;
+  }
+  #experience [data-group-year="2026"] .experience-highlights li:nth-child(2) { animation-delay: 90ms; }
+  #experience [data-group-year="2026"] .experience-highlights li:nth-child(3) { animation-delay: 180ms; }
+}
+@keyframes experience-project-enter {
+  from { opacity: .35; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
