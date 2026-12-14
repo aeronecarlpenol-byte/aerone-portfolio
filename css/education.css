@@ -1,11 +1,32 @@
 /* Education as a clear editorial spread following the experience timeline. */
 #experience .education-grid {
+  position: relative;
   display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
   gap: clamp(2.5rem, 5vw, 5rem); align-items: start; margin: 0;
   padding: clamp(1.5rem, 3vw, 3rem);
   border: 1px solid var(--border); border-radius: 18px;
   background: radial-gradient(ellipse at 0% 0%, rgb(88 166 255 / .09), transparent 65%), var(--bg-card);
   box-shadow: 0 12px 36px rgb(0 0 0 / .08);
+}
+#experience .education-grid::before {
+  content: ''; position: absolute; top: -1px; left: 2rem; width: 5rem;
+  height: 2px; background: var(--blue-highlight); border-radius: 2px;
+}
+#experience .education-grid .university-brand img {
+  box-sizing: content-box; padding: 10px; border: 1px solid var(--border);
+  border-radius: 14px; background: var(--bg-main);
+}
+#experience .education-grid .education-major {
+  display: flex; align-items: center; flex-wrap: wrap; gap: .75rem;
+}
+#experience .education-grid .education-major strong {
+  padding: .3rem .65rem; border: 1px solid var(--border);
+  border-radius: 6px; color: var(--blue-highlight); font-family: var(--font-mono);
+  background: var(--bg-main);
+}
+#experience .education-grid .edu-item-numbered { grid-template-columns: 3.25rem minmax(0, 1fr); }
+#experience .education-grid .edu-item-num {
+  padding-top: .2rem; font-size: .8rem; letter-spacing: -.02em;
 }
 #experience .education-main, #experience .education-panel,
 #experience .education-main:hover, #experience .education-panel:hover {
