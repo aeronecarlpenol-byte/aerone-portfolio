@@ -22,8 +22,7 @@
   height: 2px; background: var(--blue-highlight); border-radius: 2px;
 }
 #experience .education-grid .university-brand img {
-  box-sizing: content-box; padding: 6px; border: 1px solid var(--border);
-  border-radius: 14px; background: var(--bg-main);
+  padding: 0; border: 0; border-radius: 0; background: transparent;
 }
 #experience .education-grid .education-major {
   display: flex; align-items: center; flex-wrap: wrap; gap: .75rem;
