@@ -366,3 +366,7 @@
   from { opacity: .35; transform: translateY(12px); }
   to { opacity: 1; transform: translateY(0); }
 }
+/* Keep the four-digit year clear of the circuit wire in the narrow desktop rail. */
+@media (min-width: 1101px) {
+  #experience .field-year { font-size: clamp(4.75rem, 6vw, 5.25rem); }
+}
