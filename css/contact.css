@@ -32,8 +32,9 @@
 #contact .copy-email { min-height: 28px; padding: 0; border: 0; background: transparent; color: #a8bad0; white-space: nowrap; font: 600 .74rem var(--font-mono); cursor: pointer; }
 #contact .copy-email:hover { color: #d1edff; }
 .copy-email-status { font-size: .72rem; color: #abd8ff; }
-#contact .contact-actions { display: flex; flex-wrap: wrap; margin: 20px 0 0; gap: 8px; }
+#contact .contact-actions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 20px 0 0; gap: 8px; }
 #contact .hero-action { min-height: 43px; padding: 9px 13px; border-radius: 10px; font-size: .79rem; white-space: nowrap; }
+#contact .contact-actions .hero-action { min-width: 0; width: 100%; padding-inline: 7px; }
 #contact .hero-action svg, #contact .hero-action img { flex: 0 0 17px; width: 17px; height: 17px; }
 #contact .contact-action-status { min-height: 0; margin: 0; font-size: .72rem; color: #a8bad0; }
 #contact .contact-action-status:not(:empty) { margin-top: 8px; }
@@ -58,5 +59,6 @@
 [data-theme="light"] .contact-id__header p, [data-theme="light"] .contact-mail { color: #145cba; }
 @media (max-width: 900px) { .contact-composition { grid-template-columns: minmax(0, 1.15fr) minmax(190px, .6fr); gap: 24px; } .contact-letter { padding: 25px; } .contact-id__chip { flex-basis: 70px; width: 70px; } }
 @media (max-width: 700px) { .contact-composition { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; } .contact-letter { padding: 25px 21px; } .contact-sticker { width: min(60vw, 245px); } .portfolio-home .contact-footer { padding-bottom: 110px; } .portfolio-home .contact-footer .footer__inner { width: 100%; margin-inline: 0; flex-direction: column; align-items: flex-start; } }
+@media (max-width: 700px) { #contact .contact-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 450px) { .contact-id__header { align-items: flex-start; } .contact-id__type { max-width: 9ch; text-align: right; } .contact-id__chip { flex-basis: 54px; width: 54px; } .contact-id__email-row { grid-template-columns: minmax(0, 1fr); } .contact-copy-row { margin-top: 5px; } #contact .hero-action { flex: 1 1 auto; justify-content: center; } }
 @media (prefers-reduced-motion: reduce) { .contact-sticker, .contact-id__pulse, .contact-id__traces circle, .contact-id__signal, .contact-id__chip { animation: none; } .contact-letter, .contact-letter::after { transition: none; } .contact-motion-ready .contact-enter, .contact-motion-ready .contact-actions > a { opacity: 1; translate: none; transition: none; } }
