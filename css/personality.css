@@ -40,6 +40,11 @@
 .portfolio-home #main-content > #skills > .container {
   max-width: var(--container-max);
 }
+@media (min-width: 1101px) {
+  .portfolio-home #main-content > #skills > .container {
+    max-width: min(1400px, 78vw);
+  }
+}
 @media (max-width: 680px) {
   .skills-workbench { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .skills-workbench .skill-family { grid-column: auto; padding: 0 18px 18px; }
@@ -55,4 +60,3 @@
 @media (max-width: 360px) { #skills .skills-constellation { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 #skills .skills-constellation:has(> .tech-logo:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-
