@@ -110,6 +110,9 @@
 .portfolio-home #main-content > section.section {
   padding-block: var(--section-gap);
 }
+.portfolio-home #main-content > #about {
+  padding-top: clamp(1.25rem, 2vw, 2rem);
+}
 /* Projects and the long timeline need more entrance space than short notes. */
 .portfolio-home #main-content > #exploring,
 .portfolio-home #main-content > #experience,
