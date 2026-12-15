@@ -123,7 +123,7 @@
 #experience .learning-timeline__body h3, #experience .experience-highlights h4 {
   font-family: 'Bricolage Grotesque', var(--font-display);
 }
-#experience .field-year { font-size: clamp(5.5rem, 8vw, 7.25rem); letter-spacing: -.055em; }
+#experience .field-year { font-size: clamp(5.5rem, 8vw, 6.5rem); letter-spacing: -.055em; }
 #experience .field-annotation { color: #9cdaff; }
 #experience .field-timeline .learning-timeline__entry .learning-timeline__body > p.learning-timeline__summary {
   grid-column: 1 / -1; width: auto; max-width: 62ch; padding: 0; border: 0;
